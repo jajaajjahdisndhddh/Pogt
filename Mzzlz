@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sito Esempio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      opacity: 0.8;
+    }
+
+    nav {
+      background: #222;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    button {
+      padding: 12px 20px;
+      border: none;
+      background: #111;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    button:hover {
+      background: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Benvenuto</h1>
+    <p>Un sito semplice, chiaro e diretto</p>
+    <button onclick="scrollToSection('contatti')">Contattaci</button>
+  </header>
+
+  <nav>
+    <a href="#chi-siamo">Chi siamo</a>
+    <a href="#servizi">Servizi</a>
+    <a href="#progetti">Progetti</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+
+  <section id="chi-siamo">
+    <h2>Chi siamo</h2>
+    <p>
+      Crediamo nella semplicità e nella cura dei dettagli.
+      Ogni progetto nasce dall’ascolto e cresce con il confronto.
+    </p>
+  </section>
+
+  <section id="servizi">
+    <h2>Servizi</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Siti Web</h3>
+        <p>Moderni, veloci e ottimizzati per ogni dispositivo.</p>
+      </div>
+      <div class="card">
+        <h3>Identità Visiva</h3>
+        <p>Uno stile coerente e riconoscibile.</p>
+      </div>
+      <div class="card">
+        <h3>Supporto</h3>
+        <p>Assistenza continua anche dopo la consegna.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="progetti">
+    <h2>Progetti</h2>
+    <p>
+      Ogni lavoro è diverso perché ogni cliente ha esigenze diverse.
+    </p>
+  </section>
+
+  <section id="contatti">
+    <h2>Contatti</h2>
+    <p>Email: info@esempio.it</p>
+    <p>Telefono: +39 000 000 0000</p>
+  </section>
+
+  <footer>
+    <p>© 2026 — Tutti i diritti riservati</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({
+        behavior: "smooth"
+      });
+    }
+  </script>
+
+</body>
+</html>
